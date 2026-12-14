@@ -24,8 +24,8 @@ cask "capstan" do
   end
 
   name "capstan"
-  desc "Command line tool for Capstan, the Kubernetes operator framework"
-  homepage "https://capstan-operator.github.io"
+  desc "Command-line tool for Capstan, the Kubernetes operator framework"
+  homepage "https://capstan-operator.github.io/"
 
   livecheck do
     skip "Auto-generated on release."
